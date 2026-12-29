@@ -1,8 +1,8 @@
 <main class="page">
   <section class="question-card" aria-labelledby="question-title">
     <span class="eyebrow">A tiny question for you</span>
-    <h1 id="question-title">Will you forgive me?</h1>
-    <p class="intro">I know I messed up, and I’m really sorry.</p>
+    <h1 id="question-title">Will you forgive me po?</h1>
+    <p class="intro">I know I messed up mahal ko, and I’m very sorry.</p>
 
     <img
       class="center-picture"
@@ -10,9 +10,9 @@
       alt="A crying character asking for forgiveness"
     />
 
-    <p class="prompt">Can we make things okay again?</p>
+    <p class="prompt">Can we make things okay again? Can you forgive me po?</p>
     <div class="button-field" #field>
-      <a class="yes-button" routerLink="/sorry">Yes, of course</a>
+      <a class="yes-button" routerLink="/sorry">Yes, mahal💗</a>
       <div
         class="no-dodge"
         [style.left.px]="noLeft()"
@@ -20,7 +20,7 @@
         (pointerenter)="scheduleDodge(field)"
         (pointerleave)="cancelDodge()"
       >
-        <button class="no-button" type="button" (click)="dodgeOnClick(field)">No</button>
+        <button class="no-button" type="button" (click)="dodgeOnClick(field)">No, Ayoko!</button>
       </div>
     </div>
     <p class="small-note">Pick the answer your heart already knows 💗</p>
