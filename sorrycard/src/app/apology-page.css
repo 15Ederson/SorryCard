@@ -1,0 +1,114 @@
+.page {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(16px, 4vw, 32px) clamp(12px, 5vw, 20px);
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 16% 85%, #f9dbe5 0, transparent 32%),
+    radial-gradient(ellipse at 88% 12%, #ffe5d9 0, transparent 31%),
+    #fff8f5;
+}
+
+.sorry-card {
+  position: relative;
+  width: min(100%, 530px);
+  padding: clamp(36px, 7vw, 50px) clamp(20px, 7vw, 48px) clamp(30px, 6vw, 42px);
+  overflow: hidden;
+  border: 1px solid #f3dfe2;
+  border-radius: 8px 30px 30px 30px;
+  background:
+    linear-gradient(135deg, transparent 18px, rgb(255 255 255 / 94%) 0);
+  box-shadow: 0 24px 70px rgb(128 69 84 / 13%);
+  text-align: center;
+}
+
+.top-heart {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fce8eb;
+  color: #d65b79;
+  font-size: 1.25rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #b86779;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 11px 0 24px;
+  color: #573440;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.3rem, 8vw, 3.4rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.card-picture {
+  display: block;
+  width: min(100%, 190px);
+  margin-inline: auto;
+  aspect-ratio: 190 / 165;
+  border: 7px solid #fff;
+  border-radius: 46% 46% 42% 42%;
+  background: #f9e4e6;
+  box-shadow: 0 9px 24px rgb(128 69 84 / 15%);
+  object-fit: cover;
+}
+
+.message {
+  margin: 24px auto 18px;
+  color: #765d67;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.13rem;
+  line-height: 1.8;
+}
+
+.sign-off {
+  margin: 0 0 28px;
+  color: #bd6178;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.sign-off span {
+  margin-left: 4px;
+  font-size: 1.2rem;
+}
+
+.back-link {
+  display: inline-block;
+  padding: 11px 19px;
+  border: 1px solid #ead4da;
+  border-radius: 999px;
+  color: #9c5367;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 160ms ease;
+}
+
+.back-link:hover {
+  background: #fff2f4;
+}
+
+.back-link:focus-visible {
+  outline: 3px solid #784252;
+  outline-offset: 4px;
+}
+
+@media (max-height: 640px) {
+  .page {
+    align-items: start;
+    padding-top: max(68px, 10vh);
+  }
+}

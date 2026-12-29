@@ -1,0 +1,19 @@
+<div class="sound-control">
+  <button
+    class="sound-toggle"
+    type="button"
+    [attr.aria-pressed]="soundEnabled()"
+    (click)="toggleSound()"
+  >
+    <span aria-hidden="true">♪</span>
+    Sound {{ soundEnabled() ? 'on' : 'off' }}
+  </button>
+  <p class="sound-error" aria-live="polite">{{ soundError() }}</p>
+</div>
+<audio
+  #audioPlayer
+  src="audio/%40TheMarias%20-%20No%20One%20Noticed%20(Lyrics)%20%5BbJcypNi9t9M%5D.mp3"
+  loop
+  preload="none"
+></audio>
+<router-outlet />

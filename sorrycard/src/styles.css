@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+html {
+  min-height: 100%;
+  background: #fff8f5;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: #38252d;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}

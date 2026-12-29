@@ -1,0 +1,28 @@
+<main class="page">
+  <section class="question-card" aria-labelledby="question-title">
+    <span class="eyebrow">A tiny question for you</span>
+    <h1 id="question-title">Will you forgive me?</h1>
+    <p class="intro">I know I messed up, and I’m really sorry.</p>
+
+    <img
+      class="center-picture"
+      src="gifs/cry.webp"
+      alt="A crying character asking for forgiveness"
+    />
+
+    <p class="prompt">Can we make things okay again?</p>
+    <div class="button-field" #field>
+      <a class="yes-button" routerLink="/sorry">Yes, of course</a>
+      <div
+        class="no-dodge"
+        [style.left.px]="noLeft()"
+        [style.top.px]="noTop()"
+        (pointerenter)="scheduleDodge(field)"
+        (pointerleave)="cancelDodge()"
+      >
+        <button class="no-button" type="button" (click)="dodgeOnClick(field)">No</button>
+      </div>
+    </div>
+    <p class="small-note">Pick the answer your heart already knows 💗</p>
+  </section>
+</main>
