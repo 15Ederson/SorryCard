@@ -36,6 +36,16 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Deploying to Vercel
+
+The Angular production build prerenders the app's routes as static pages. The Vercel configuration publishes the generated `dist/sorrycard/browser` directory.
+
+1. Push this repository to GitHub using GitHub Desktop.
+2. In [Vercel](https://vercel.com/), choose **Add New → Project** and import this GitHub repository. Authorize Vercel to access the repository if prompted.
+3. Keep the build settings from `vercel.json` and choose **Deploy**.
+
+Vercel will build and publish the site. Future pushes to the connected GitHub branch will trigger new deployments automatically.
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
